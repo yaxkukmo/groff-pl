@@ -1,0 +1,10 @@
+name TGTS
+internalname TeXGyreTermes-Regular
+spacewidth 250
+encoding text-pl.enc
+special
+
+charset
+sq	760,550,50	0	884	H22073
+ul	500,0,125	0	95	underscore
+ru	500,0,125	0	95	underscore

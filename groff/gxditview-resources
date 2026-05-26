@@ -1,0 +1,22 @@
+GXditview.fontMap: CR\t-adobe-courier-medium-r-normal--*-100-*-*-*-*-iso8859-1\n\
+CB	-adobe-courier-bold-r-normal--*-100-*-*-*-*-iso8859-1\n\
+CI	-adobe-courier-medium-o-normal--*-100-*-*-*-*-iso8859-1\n\
+CBI	-adobe-courier-bold-o-normal--*-100-*-*-*-*-iso8859-1\n\
+HR	-adobe-helvetica-medium-r-normal--*-100-*-*-*-*-iso8859-1\n\
+HB	-adobe-helvetica-bold-r-normal--*-100-*-*-*-*-iso8859-1\n\
+HI	-adobe-helvetica-medium-o-normal--*-100-*-*-*-*-iso8859-1\n\
+HBI	-adobe-helvetica-bold-o-normal--*-100-*-*-*-*-iso8859-1\n\
+NR	-adobe-new century schoolbook-medium-r-normal--*-100-*-*-*-*-iso8859-1\n\
+NB	-adobe-new century schoolbook-bold-r-normal--*-100-*-*-*-*-iso8859-1\n\
+NI	-adobe-new century schoolbook-medium-i-normal--*-100-*-*-*-*-iso8859-1\n\
+NBI	-adobe-new century schoolbook-bold-i-normal--*-100-*-*-*-*-iso8859-1\n\
+S	-adobe-symbol-medium-r-normal--*-100-*-*-*-*-adobe-fontspecific\n\
+SS	-adobe-symbol-medium-r-normal--*-100-*-*-*-*-adobe-fontspecific\n\
+TR	-adobe-times-medium-r-normal--*-100-*-*-*-*-iso8859-2\n\
+TB	-adobe-times-bold-r-normal--*-100-*-*-*-*-iso8859-2\n\
+TI	-adobe-times-medium-i-normal--*-100-*-*-*-*-iso8859-2\n\
+TBI	-adobe-times-bold-i-normal--*-100-*-*-*-*-iso8859-2\n\
+TGTR	-adobe-times-medium-r-normal--*-100-*-*-*-*-iso8859-2\n\
+TGTB	-adobe-times-bold-r-normal--*-100-*-*-*-*-iso8859-2\n\
+TGTI	-adobe-times-medium-i-normal--*-100-*-*-*-*-iso8859-2\n\
+TGTBI	-adobe-times-bold-i-normal--*-100-*-*-*-*-iso8859-2

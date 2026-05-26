@@ -1,0 +1,7 @@
+# List of downloadable fonts
+# PostScript-name	Filename
+
+TeXGyreTermes-Regular	@FONTSDIR@/texgyretermes-regular.pfa
+TeXGyreTermes-Bold	@FONTSDIR@/texgyretermes-bold.pfa
+TeXGyreTermes-Italic	@FONTSDIR@/texgyretermes-italic.pfa
+TeXGyreTermes-BoldItalic	@FONTSDIR@/texgyretermes-bolditalic.pfa
